@@ -1,7 +1,7 @@
 {
 	"compatibility_date": "2025-10-08",
 	"main": "src/index.ts",
-	"name": "this-is-ai",
+	"name": "this-is-ai-lol",
 	"upload_source_maps": true,
 	"d1_databases": [
 		{
