@@ -17,7 +17,7 @@ export function renderHtml(content: string) {
           <!--h1>🎉 Successfully connected d1-template to D1</h1-->
         </header>
         <main>
-		<p>${content[0].author}</p>
+		<p>${content}</p>
           <!--p>Your D1 Database contains the following data:</p>
           <pre><code><span style="color: #0E838F">&gt; </span>SELECT * FROM comments LIMIT 3;<br>cont</code></pre>
           <small class="blue">
