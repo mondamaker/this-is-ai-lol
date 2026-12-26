@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "this-is-ai-lol",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "80052d26-2d9e-4a15-b3f7-fcaf5aeef955",
+			"database_name": "this-is-ai-lol-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
